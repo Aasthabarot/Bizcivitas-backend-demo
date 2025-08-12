@@ -129,3 +129,6 @@ dist
 *.json
 .env*
 pm2.config.cjs
+*.json
+.env*
+pm2.config.cjs
