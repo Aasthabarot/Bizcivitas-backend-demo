@@ -1,4 +1,9 @@
 # Logs
+# .gitignore
+*.json
+.env*
+pm2.config.cjs
+
 logs
 *.log
 npm-debug.log*
