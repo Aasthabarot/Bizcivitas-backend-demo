@@ -126,3 +126,6 @@ dist
 /public/qrcodes/
 
 
+*.json
+.env*
+pm2.config.cjs
